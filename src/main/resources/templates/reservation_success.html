@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Reservation Success</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-image: url('/img/plane-bg.jpg');
+            background-size: cover;
+            background-position: center;
+            color: white;
+        }
+
+        .container {
+            width: 450px;
+            margin: 80px auto;
+            padding: 30px;
+            background: rgba(0, 0, 0, 0.55);
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        h2 {
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+
+        .info-box {
+            margin: 10px 0;
+            padding: 12px;
+            background: rgba(255,255,255,0.12);
+            border-radius: 6px;
+            font-size: 18px;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 12px 30px;
+            background: #0078ff;
+            border: none;
+            font-size: 18px;
+            border-radius: 8px;
+            cursor: pointer;
+            color: white;
+        }
+
+        button:hover {
+            background: #005fcc;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Reservation Submitted Successfully!</h2>
+
+    <div class="info-box" th:text="'Reservation ID: ' + ${reservation.id}"></div>
+
+    <div class="info-box" th:text="'Passenger: ' + ${reservation.customer.firstName} + ' ' + ${reservation.customer.lastName}"></div>
+
+    <button onclick="window.location.href='/'">Back to Home</button>
+
+</div>
+
+</body>
+</html>
