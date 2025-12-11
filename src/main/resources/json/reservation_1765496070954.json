@@ -1,0 +1,16 @@
+{
+  "id" : null,
+  "firstname" : null,
+  "lastname" : null,
+  "passengers" : 3,
+  "travelClass" : "Economy",
+  "travelTime" : "18:37",
+  "travelDate" : "2025-12-26",
+  "customer" : {
+    "firstName" : "Joe",
+    "lastName" : "Cypher",
+    "phone" : "3658838766",
+    "email" : null
+  },
+  "payment" : null
+}
